@@ -18,12 +18,12 @@ packages = ["hopper_ollama"]
 
 [project.optional-dependencies]
 dev = [
-    "pytest>=9.0.2",
+    "pytest>=9.0.3",
     "pytest-asyncio>=1.3.0",
 ]
 
 [tool.uv]
 dev-dependencies = [
-    "pytest>=9.0.2",
+    "pytest>=9.0.3",
     "pytest-asyncio>=1.3.0",
 ]
